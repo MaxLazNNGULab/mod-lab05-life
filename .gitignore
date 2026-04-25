@@ -1,0 +1,13 @@
+bin/
+obj/
+
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+*.user
+*.suo
+.vs/
+
+Life/state.txt
